@@ -3,7 +3,8 @@
 > Product and project / delivery manager based in Berlin, working at HelloFresh. Certified Scrum Master and Product Owner, PMP. Author of the Telegram channel @pm_god about managing IT projects, founder of the PM community "ПМ совет", and consultant on software development processes.
 
 ## Pages
-- [Home](https://kavaleuski.me/) (Russian): bio, projects, blog, community, consulting, contacts
+- [Home (Russian)](https://kavaleuski.me/): bio, projects, blog, community, consulting, contacts
+- [Home (English)](https://kavaleuski.me/eng): English version of the same page
 
 ## Projects
 - Banuba Video Editor SDK: mobile SDK for video editing (https://www.banuba.com/video-editor-sdk)
