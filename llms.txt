@@ -14,8 +14,14 @@
 - [@pm_god Telegram channel](https://t.me/pm_god): posts on IT project management
 - [ПМ совет community](https://t.me/pm_sovet): community for project managers
 
+## Consultations
+Roman offers consultations in two areas:
+- Career consulting: job search, getting promoted, adapting your career to the European market, reviewing your CV and LinkedIn profile.
+- Project consulting: deadlines slipping, broken features, a stalled project, an unhappy boss, or setting up work with a new client or investor.
+To book, write by email (roma@kavaleuski.me) or on Telegram (https://t.me/pm_god_ads).
+
 ## Contact
 - Email: roma@kavaleuski.me
-- Telegram: https://t.me/romkovalevsky
+- Telegram: https://t.me/romkovalevsky (personal), https://t.me/pm_god_ads (consultations and ads)
 - LinkedIn: https://www.linkedin.com/in/roman-kovalevsky/
 - Scrum.org: https://www.scrum.org/user/329245
